@@ -6,9 +6,9 @@
   "author": "Bret Fisher <bret@bretfisher.com>",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "start-watch": "nodemon src/index.js --inspect=0.0.0.0:9229",
-    "start-wait-debuger": "nodemon src/index.js --inspect-brk=0.0.0.0:9229",
+    "start": "node init && node src/index.js",
+    "start-watch": "node init && nodemon src/index.js --inspect=0.0.0.0:9229",
+    "start-wait-debuger": "node init && nodemon src/index.js --inspect-brk=0.0.0.0:9229",
     "test": "cross-env NODE_ENV=test PORT=8081 mocha --timeout 10000 --exit --inspect=0.0.0.0:9230",
     "test-watch": "nodemon --exec \"npm test\"",
     "test-wait-debuger": "cross-env NODE_ENV=test PORT=8081 mocha --no-timeouts --exit --inspect-brk=0.0.0.0:9230"
